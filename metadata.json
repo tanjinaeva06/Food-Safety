@@ -1,0 +1,6 @@
+{
+  "name": "FoodSafe BD",
+  "description": "Know Your Food. Protect Your Health. Biotechnology-based food safety testing, sample collection, and digital reporting platform in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
